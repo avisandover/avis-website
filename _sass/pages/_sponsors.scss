@@ -1,0 +1,205 @@
+#sponsors {
+  $switchover-width: 768px;
+  $sidebar-width: 200px;
+  $link-color: #4C5761;
+  $sidebar-background-color: #f4f4f7;
+  text-align: center;
+  #sidebar-toggler {
+    display: none;
+    
+    &:checked {
+      @media (max-width: $switchover-width) {
+        ~ .sidebar {
+          @include transform(translateX($sidebar-width));
+        }
+        
+        ~ .toggle {
+          @include transform(translateX($sidebar-width));
+        }
+        
+        ~ .page-content {
+          @include transform(translateX($sidebar-width));
+        }
+      }
+    }
+  }
+  
+  .toggle {
+    font-size: 32px;
+    position: fixed;
+    left: 20px;
+    top: 80px;
+    z-index: 1;
+    @include transition-property(transform);
+    @include transition-duration(0.5s);
+    
+    @media (min-width: $switchover-width + 1) {
+      display: none;
+    }
+    
+    &:hover {
+      color: yellowgreen;
+    }
+  }
+  
+  .sidebar {
+    position: fixed;
+    left: 0px;
+    top: 50px;
+    bottom: 0px;
+    width: $sidebar-width;
+    padding: 20px 12px 20px 10px;
+    background-color: $sidebar-background-color;
+    overflow-y: auto;
+    @include transition(0.5s);
+    
+    @media (max-width: $switchover-width) {
+      left: -$sidebar-width;
+    }
+    
+    a {
+      color: $link-color;
+      width: 100%;
+      display: inline-block;
+      padding: 5px 10px;
+      text-decoration: none;
+      
+      $hover-color: #D9E9C8;
+      &[href] {
+        font-style: normal;
+        &:hover, &:active {
+          background-color: $hover-color;
+          cursor: pointer;
+        }
+        &.active {
+          background-color: #CEE3B9;
+          font-weight: bold;
+          letter-spacing: 0px;
+          &:hover {
+            background-color: $hover-color;
+          }
+        }
+      }
+    }
+    
+    .map {
+      text-align: center;
+      font-size: 12px;
+      a, img { 
+        width: 100%;
+      }
+      a {
+        font-size: 16px;
+        padding-bottom: 0px;
+      }
+      a:hover {
+        background-color: rgba(0, 0, 0, 0);
+        text-decoration: underline
+      }
+    }
+    
+    h4 {
+      margin-top: 20px;
+      margin-bottom: 0px;
+      width: 100%;
+      
+      a[href]:hover {
+        background-color: rgba(0, 0, 0, 0);
+        text-decoration: underline;
+      }
+    }
+    
+    hr {
+      margin: 0px 0 10px;
+      border-top-color: #5b636a;
+    }
+    
+    ul {
+      padding-left: 0px;
+      list-style: none;
+      
+      li {
+        margin-bottom: 0px;
+        font-style: italic;
+        font-size: 14px;
+      }
+    }
+  }
+  
+  .page-content {
+    margin-left: $sidebar-width;
+    padding: 20px 0;
+    @include transition(0.5s);
+
+    @media (max-width: $switchover-width) {
+      margin-left: 50px;
+    }
+    
+    > div {
+      max-width: 900px;
+      margin: 0 auto 10px;
+      padding: 0 30px;
+      @include clearfix;
+    }
+    
+    h4 {
+      margin-top: 25px;
+    }
+    
+    .reservation-center {
+      width: calc(100% - 250px);
+      float: left;
+      padding-right: 40px;
+      
+      @media (max-width: $switchover-width) {
+        width: 100%;
+        padding-right: 0px;
+      }
+      
+      > figure {
+        float: right;
+        text-align: center;
+        margin-left: 20px;
+        margin-bottom: 20px;
+      }
+      
+      .figures {
+        margin: 10px auto;
+        text-align: center;
+        
+        figure {
+          display: inline-block;
+          margin: 10px;
+        }
+      }
+    }
+    
+    .reservation-side {
+      width: 250px;
+      float: left;
+      
+      .map {
+        text-align: center;
+        margin-top: 20px;
+        
+        a, img {
+          height: auto;
+          max-width: 100%;
+        }
+      }
+      
+      @media (max-width: $switchover-width) {
+        width: 100%;
+      }
+      
+      h5 {
+        margin-top: 20px;
+      }
+    }
+    
+    footer {
+      float: left;
+      width: 100%;
+    }
+  }
+}
