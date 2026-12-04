@@ -11,6 +11,49 @@
 
 var avisEvents = [
 
+    {
+	title: 'Winter Solstice Lantern Walk',
+	location: 'Hammond Reservation, 288 High Plain Road',
+	description: 'Hosted by Andover Conservation Division<br/>Get outside and enjoy the Winter Solstice in real time, we will have lanterns for when it gets dark!<br><b>Who?</b><br/> Everyone is welcome! This event has been organized by Andover Conservation and although registration is not required it is appreciated (<a href="https://www.signupgenius.com/go/10C0444AEAA2FA6F9C16-67902658-winter">Andover Conservation: Winter Solstice Lantern Walk</a> )!<br/><b>What?</b><br/>While things are busier than ever with the holidays quickly nature is slowing down! The winter solstice is the moment at which our hemisphere is tilted the furthest away from the sun! This year the moment that the Northern Hemisphere completes that tilt is at 3:50pm! So, we will meet at 3:30 so that we can all enjoy this moment together and slow down a little.<br/><b>Where?</b><br/>We will meet at the parking area for Virginia Hammond Reservation at 288 High Plain Road in Andover, MA.<br/><b>Questions?</b><br/>Please reach out to Conservation with any questions at 978-623-8632 or <a href="mailto:abigail.mahoney@andoverma.us">abigail.mahoney@andoverma.us</a>',
+	start: '2026-12-21T15:30',
+	end: '2026-12-21T17:00'
+    },
+    {
+	title: '2026 Photo Contest Deadline',
+	location: '<a href="https://avisandover.org/competitions/2026-photo/index.html">Details</a>',
+	description: 'The photo contest is open for you to submit your photos.',
+	start: '2027-01-30T24:00'
+    },
+    {
+	title: 'Winter Ales & Trails Hike',
+	location: 'TBD',
+	description: 'A series of hikes on Sunday afternoons, then meet back at Oak and Iron. The hike is typically 1.5-2 hours long. More details to come.',
+	start: '2027-02-07T14:00'
+    },
+    {
+	title: 'Winter Ales & Trails Hike',
+	location: 'TBD',
+	description: 'A series of hikes on Sunday afternoons, then meet back at Oak and Iron. The hike is typically 1.5-2 hours long. More details to come.',
+	start: '2027-02-14T14:00'
+    },
+    {
+	title: 'Winter Ales & Trails Hike',
+	location: 'TBD',
+	description: 'A series of hikes on Sunday afternoons, then meet back at Oak and Iron. The hike is typically 1.5-2 hours long. More details to come.',
+	start: '2027-02-21T14:00'
+    },
+    {
+	title: 'Winter Ales & Trails Hike',
+	location: 'TBD',
+	description: 'A series of hikes on Sunday afternoons, then meet back at Oak and Iron. The hike is typically 1.5-2 hours long. More details to come.',
+	start: '2027-02-28T14:00'
+    },
+    {
+	title: 'Eco Team Invasive Plant identification and Removal Session.',
+	location: '<a href="http://eepurl.com/ipSNWc">Sign up for Eco Team emails</a>',
+	description: 'Read about Eco Team on the <a href="">blog</a>.  Exact dates & times are TBD',
+	start: '2027-04-13T08:30'
+    },
 		{
 				title: 'Andover Autumn Ales & Trails (AA&T)',
 				location: 'Shawsheen and Vale Reservations',
