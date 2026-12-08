@@ -19,9 +19,9 @@ var avisEvents = [
 	end: '2026-12-21T17:00'
     },
     {
-	title: '2026 Photo Contest Deadline',
+	title: '2026 Photo Contest Deadline is January 30, 2027',
 	location: '<a href="https://avisandover.org/competitions/2026-photo/index.html">Details</a>',
-	description: 'The photo contest is open for you to submit your photos.',
+	description: 'The photo contest is open now for submissions.  Visit the <a href="competitions/2026-photo/index.html">contest page</a> for information and to view past winners.',
 	start: '2027-01-30T23:59'
     },
     {
