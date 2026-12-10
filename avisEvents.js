@@ -25,27 +25,27 @@ var avisEvents = [
 	start: '2027-01-30T23:59'
     },
     {
-	title: 'Winter Ales & Trails Hike',
+	title: 'Andover Ales & Trails (AA&T)',
 	location: 'Bessie Goldsmith Reservation',
-	description: 'A series of hikes on Sunday afternoons, then meet back at Oak and Iron. The hike is typically 1.5-2 hours long. <a href="https://us.list-manage.com/5hFYkTyiLsi?e=357f7d31f5&c2id=90e5b266ad1a54ba77f8c3b68efa0b70">Registration will be available through the Everbrite listing</a> and opens 10 days before the hike.',
+	description: 'Hike Goldsmith Woodlands Reservation, then meet back at Oak and Iron. <a href="https://us.list-manage.com/5hFYkTyiLsi?e=357f7d31f5&c2id=90e5b266ad1a54ba77f8c3b68efa0b70">Registration will be available through the Everbrite listing</a> and opens 10 days before the hike.',
 	start: '2027-02-07T13:15'
     },
     {
-	title: 'Winter Ales & Trails Hike',
+	title: 'Andover Ales & Trails (AA&T)',
 	location: 'Shawsheen and Vale Reservations',
-	description: 'A series of hikes on Sunday afternoons, then meet back at Oak and Iron. The hike is typically 1.5-2 hours long. <a href="https://us.list-manage.com/5hFYkTyiLsi?e=357f7d31f5&c2id=90e5b266ad1a54ba77f8c3b68efa0b70">Registration will be available through the Everbrite listing</a> and opens 10 days before the hike.',
+	description: 'Hike along the Shawsheen River through the Shawsheen and Vale Reservations, then meet back at Oak and Iron. <a href="https://us.list-manage.com/5hFYkTyiLsi?e=357f7d31f5&c2id=90e5b266ad1a54ba77f8c3b68efa0b70">Registration will be available through the Everbrite listing</a> and opens 10 days before the hike.',
 	start: '2027-02-14T13:15'
     },
     {
-	title: 'Winter Ales & Trails Hike',
+	title: 'Andover Ales & Trails (AA&T)',
 	location: 'Wood Hill/Bald Hill Reservations',
-	description: 'A series of hikes on Sunday afternoons, then meet back at Oak and Iron. The hike is typically 1.5-2 hours long. <a href="https://us.list-manage.com/5hFYkTyiLsi?e=357f7d31f5&c2id=90e5b266ad1a54ba77f8c3b68efa0b70">Registration will be available through the Everbrite listing</a> and opens 10 days before the hike.',
+	description: 'Hike Wood Hill and Bald Hill Reservations, then meet back at Oak and Iron. <a href="https://us.list-manage.com/5hFYkTyiLsi?e=357f7d31f5&c2id=90e5b266ad1a54ba77f8c3b68efa0b70">Registration will be available through the Everbrite listing</a> and opens 10 days before the hike.',
 	start: '2027-02-21T13:15'
     },
     {
-	title: 'Winter Ales & Trails Hike',
+	title: 'Andover Ales & Trails (AA&T)',
 	location: 'Holt Hill and Ward Reservation',
-	description: 'A series of hikes on Sunday afternoons, then meet back at Oak and Iron. The hike is typically 1.5-2 hours long. <a href="https://us.list-manage.com/5hFYkTyiLsi?e=357f7d31f5&c2id=90e5b266ad1a54ba77f8c3b68efa0b70">Registration will be available through the Everbrite listing</a> and opens 10 days before the hike.',
+	description: 'Hike Holt Hill and Ward Reservation, then meet back at Oak and Iron.<a href="https://us.list-manage.com/5hFYkTyiLsi?e=357f7d31f5&c2id=90e5b266ad1a54ba77f8c3b68efa0b70">Registration will be available through the Everbrite listing</a> and opens 10 days before the hike.',
 	start: '2027-02-28T13:15'
     },
     {
